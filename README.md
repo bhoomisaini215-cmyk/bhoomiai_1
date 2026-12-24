@@ -1,7 +1,8 @@
 # bhoomiai_1
 this is my first github repository
 <br>
-Author - Bhoomika saini
+Author - Bhoomika Saini
+
 
 
 
